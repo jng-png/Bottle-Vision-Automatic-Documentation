@@ -1,0 +1,25 @@
+var diagnose__presence_8py =
+[
+    [ "diagnose_presence._", "namespacediagnose__presence.html#a0b631e884e266df0e63ee03f1293b809", null ],
+    [ "diagnose_presence.BASELINE", "namespacediagnose__presence.html#a74b2b0596c9e2280ac71bc21aea36103", null ],
+    [ "diagnose_presence.CHECKPOINT", "namespacediagnose__presence.html#a12ceb3513edb1ff78eea6c56d5aa875a", null ],
+    [ "diagnose_presence.dataset", "namespacediagnose__presence.html#aea1331ea9ef09ae735eeb4607363bbf7", null ],
+    [ "diagnose_presence.device", "namespacediagnose__presence.html#aea14fbdadad789dff322fa34f1c83fc6", null ],
+    [ "diagnose_presence.generator", "namespacediagnose__presence.html#a3c05a0864af3cc296c3aaa68b17f8694", null ],
+    [ "diagnose_presence.inputs", "namespacediagnose__presence.html#a2b3daef7ac31f28d402679bb82c3a312", null ],
+    [ "diagnose_presence.mask_logits", "namespacediagnose__presence.html#ad1a8f2e7d5b748b9d35adb79f853b8be", null ],
+    [ "diagnose_presence.model", "namespacediagnose__presence.html#ace75bef9ae3d0a4f9c22facb528fbf45", null ],
+    [ "diagnose_presence.precision", "namespacediagnose__presence.html#a5fab1898eb7c517aa2cb79aa46489124", null ],
+    [ "diagnose_presence.predicted", "namespacediagnose__presence.html#ad8ad47c6ad98f1223bf2df99ed245818", null ],
+    [ "diagnose_presence.presence", "namespacediagnose__presence.html#a1c0377123df0f3791fd816e7e0e1c194", null ],
+    [ "diagnose_presence.presence_logits", "namespacediagnose__presence.html#a4a4995a2c2800adb3069f1d38987f241", null ],
+    [ "diagnose_presence.probability", "namespacediagnose__presence.html#aa0227525968e3ada1bcacb66a9bbcd08", null ],
+    [ "diagnose_presence.recall", "namespacediagnose__presence.html#a00b0e0cd931dd1ca167edfdfc374909a", null ],
+    [ "diagnose_presence.results", "namespacediagnose__presence.html#abb07cb2a012a3cb5f669bdf47cb0badf", null ],
+    [ "diagnose_presence.ROOT", "namespacediagnose__presence.html#af542eba5d98d5edd463ff7729d87918a", null ],
+    [ "diagnose_presence.targets", "namespacediagnose__presence.html#acda58b008d45f2bb30d9df28574b3967", null ],
+    [ "diagnose_presence.tp", "namespacediagnose__presence.html#ae30da14462c2d7b05a5c71b1c88fc0ff", null ],
+    [ "diagnose_presence.train_size", "namespacediagnose__presence.html#a6edb6832b65b4ea840e27bfa1831d157", null ],
+    [ "diagnose_presence.val_size", "namespacediagnose__presence.html#adc08d15d4718674cd89b498b0db5741d", null ],
+    [ "diagnose_presence.validation", "namespacediagnose__presence.html#a8a85fd27d02ffc6427c83849d40f1046", null ]
+];

@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['label_0',['Comparing one label',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md65',1,'']]],
+  ['label_20configuration_1',['Block 1 — Imports and label configuration',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2bariq__visual__errors_2docs_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md42',1,'']]],
+  ['labelme_20json_3a_20file_20integration_20and_20persistence_2',['H. &lt;span class=&quot;tt&quot;&gt;images/&lt;/span&gt; and LabelMe JSON: file integration and persistence',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md18',1,'']]],
+  ['labels_3',['labels',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md104',1,'2. Data and labels'],['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md60',1,'Imports and labels']]],
+  ['layout_4',['Example directory layout',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_metrics_01-_01_r_e_a_d_m_e.html#autotoc_md72',1,'']]],
+  ['learning_20annotation_20correction_5',['BarIQ — Machine Learning Annotation Correction',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html',1,'']]],
+  ['learning_20objective_6',['7. &lt;span class=&quot;tt&quot;&gt;losses.py&lt;/span&gt; — Learning objective',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md119',1,'']]],
+  ['limitations_7',['Limitations',['../dir_151cd947ef11b6fb0b479681b4bc5bd0.html#autotoc_md57',1,'Limitations'],['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html#autotoc_md89',1,'Limitations']]],
+  ['limitations_8',['limitations',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_bar_i_q___v2___r_e_a_d_m_e.html#autotoc_md97',1,'Known issues and limitations'],['../dir_e6e4fe423fc2ffbe9b128ec517dfa20d.html#autotoc_md40',1,'Notes and limitations'],['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_metrics_01-_01_r_e_a_d_m_e.html#autotoc_md80',1,'Scope and limitations']]],
+  ['limitations_20and_20research_20risks_9',['16. Limitations and research risks',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md149',1,'']]],
+  ['line_20entry_20point_10',['Block 7 — Command-line entry point',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2bariq__visual__errors_2docs_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md48',1,'']]],
+  ['line_20refinement_20kan_206_20kan_209_20code_20review_203_11',['BarIQ: OpenCV Liquid-Line Refinement (KAN-6, KAN-9, Code Review 3)',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html',1,'']]],
+  ['liquid_20line_20refinement_20kan_206_20kan_209_20code_20review_203_12',['BarIQ: OpenCV Liquid-Line Refinement (KAN-6, KAN-9, Code Review 3)',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html',1,'']]],
+  ['locally_13',['Running locally',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_bar_i_q___v2___r_e_a_d_m_e.html#autotoc_md98',1,'']]],
+  ['logic_20reference_14',['F. &lt;span class=&quot;tt&quot;&gt;model/visualize_predictions_v2.py&lt;/span&gt;: existing inference logic reference',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md16',1,'']]],
+  ['loop_15',['Simplified training loop',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md129',1,'']]],
+  ['loop_20and_20checkpoints_16',['8. &lt;span class=&quot;tt&quot;&gt;train.py&lt;/span&gt; — Training loop and checkpoints',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md126',1,'']]],
+  ['loss_17',['loss',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md122',1,'Component B: Dice loss'],['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md124',1,'Total loss']]],
+  ['losses_20py_20—_20learning_20objective_18',['7. &lt;span class=&quot;tt&quot;&gt;losses.py&lt;/span&gt; — Learning objective',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md119',1,'']]]
+];

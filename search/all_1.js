@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['a_20decision_20is_20made_0',['How a decision is made',['../md_docs_2guide_2opencv.html#autotoc_md20',1,'']]],
+  ['a_20regression_1',['Investigate a regression',['../md_docs_2guide_2model.html#autotoc_md18',1,'']]],
+  ['absent_5fcount_2',['absent_count',['../namespacetest__dataset.html#aac827227ca436bc89d955aac13fae4eb',1,'test_dataset']]],
+  ['actual_5fpresent_3',['actual_present',['../namespaceevaluate__multitask.html#a58fee3786a651971ed1de4f60fa7780a',1,'evaluate_multitask.actual_present'],['../namespacevisualize__predictions.html#a155aa1671fd4b026b9d5214123649e00',1,'visualize_predictions.actual_present']]],
+  ['add_5ftitle_4',['add_title',['../namespacevisualize__predictions.html#a77d0533d53ba6c2ba18389772bfd8c6c',1,'visualize_predictions.add_title()'],['../namespacevisualize__predictions__v2.html#a77d0533d53ba6c2ba18389772bfd8c6c',1,'visualize_predictions_v2.add_title()']]],
+  ['ai_5fiou_5',['ai_iou',['../namespaceevaluate.html#a7be59af4a332c995c58603f428762b23',1,'evaluate']]],
+  ['ai_5fmean_6',['ai_mean',['../namespaceevaluate.html#a020e92223ae68fd669dbfc7ad3f8f649',1,'evaluate']]],
+  ['analyze_7',['analyze',['../namespacevisualize__errors.html#aea389145dbe35c997e06d844178bc578',1,'visualize_errors.analyze()'],['../namespacebaseline.html#aabeb4e7202861f6612ee396a28f2085d',1,'baseline.analyze()'],['../namespacemask__metrics.html#abb1c9e48e5fd4208a0b3647819d360e3',1,'mask_metrics.analyze()']]],
+  ['and_20annotation_20workflow_8',['React and annotation workflow',['../md_docs_2guide_2frontend.html',1,'']]],
+  ['and_20electron_20ipc_9',['TypeScript and Electron IPC',['../md_docs_2guide_2ipc.html',1,'']]],
+  ['and_20evaluation_10',['Model and evaluation',['../md_docs_2guide_2model.html',1,'']]],
+  ['and_20export_11',['SQLite, saving and export',['../md_docs_2guide_2storage.html',1,'']]],
+  ['and_20failure_20handling_12',['Processing and failure handling',['../md_docs_2guide_2ipc.html#autotoc_md14',1,'']]],
+  ['and_20identity_13',['Import and identity',['../md_docs_2guide_2storage.html#autotoc_md24',1,'']]],
+  ['and_20outputs_14',['Training data and outputs',['../md_docs_2guide_2model.html#autotoc_md16',1,'']]],
+  ['annotation_20workflow_15',['React and annotation workflow',['../md_docs_2guide_2frontend.html',1,'']]],
+  ['annotationerror_16',['AnnotationError',['../classopencv__refine_1_1_annotation_error.html',1,'opencv_refine']]],
+  ['api_17',['Flask API',['../md_docs_2guide_2api.html',1,'']]],
+  ['api_2emd_18',['api.md',['../api_8md.html',1,'']]],
+  ['api_5flist_19',['api_list',['../namespaceapp.html#aa0039883c061779af3f0ccebaf0da2fe',1,'app']]],
+  ['app_20',['app',['../namespaceapp.html',1,'app'],['../namespaceapp.html#a675b4ea702c13dc4b8c05f985a25b496',1,'app.app']]],
+  ['app_2epy_21',['app.py',['../app_8py.html',1,'']]],
+  ['architecture_22',['Architecture',['../md_docs_2guide_2architecture.html',1,'']]],
+  ['architecture_2emd_23',['architecture.md',['../architecture_8md.html',1,'']]],
+  ['args_24',['ARGS',['../namespaceapp.html#a3b168435217b541b4285c587a39d3248',1,'app']]]
+];

@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['mask_5fhead_0',['mask_head',['../classnetwork_1_1_mask_correction_net.html#aa2206bba4d0cba2105f902e15e3ba065',1,'network.MaskCorrectionNet.mask_head'],['../classnetwork__v1_1_1_mask_correction_net.html#adb0e617f6b427c2ee52627faea99bf4a',1,'network_v1.MaskCorrectionNet.mask_head'],['../classnetwork__v2_1_1_mask_correction_net.html#a8173fce9ea4a565b4f4363d642e451e0',1,'network_v2.MaskCorrectionNet.mask_head']]],
+  ['mask_5flogits_1',['mask_logits',['../namespacediagnose__presence.html#ad1a8f2e7d5b748b9d35adb79f853b8be',1,'diagnose_presence.mask_logits'],['../namespaceevaluate__multitask.html#aa26272dd53a7f2823be29a309b6500c0',1,'evaluate_multitask.mask_logits'],['../namespacetest__losses.html#acdfc58f682413dd9ce3d6b752d8c3a91',1,'test_losses.mask_logits'],['../namespacetest__network.html#a385197c98bb6d586b2c775a0bd821ba7',1,'test_network.mask_logits'],['../namespacetrain.html#a22742e2342fcd7a7a61bb5ac978fef2e',1,'train.mask_logits'],['../namespacetrain__v1.html#a5cfb06ed9023969a4bcd2afa49c0dce6',1,'train_v1.mask_logits'],['../namespacetrain__v2.html#ae33b7b36c188cfe5a72d289285a06d68',1,'train_v2.mask_logits'],['../namespacevisualize__predictions.html#a5222dc076d0453e0258737baaf0effd8',1,'visualize_predictions.mask_logits']]],
+  ['mask_5fpresent_2',['mask_present',['../namespacediagnose__labels.html#ac51c37f5069e3ba35a9c8dfb706f7f38',1,'diagnose_labels']]],
+  ['mask_5fthreshold_3',['MASK_THRESHOLD',['../namespacev2__inference.html#a63b59de1b32730d02e55f087faf665d6',1,'v2_inference.MASK_THRESHOLD'],['../namespacevisualize__predictions.html#ad2a9ced3b782171893dc23198632459d',1,'visualize_predictions.MASK_THRESHOLD']]],
+  ['mask_5fthresholds_4',['MASK_THRESHOLDS',['../namespacev2__inference.html#a85876e53127890c00b84fd2801e2984d',1,'v2_inference']]],
+  ['max_5fglass_5',['MAX_GLASS',['../namespaceopencv__refine.html#aaf79d01b9022bc2e3f1df88378917b37',1,'opencv_refine']]],
+  ['max_5fline_5fthickness_6',['MAX_LINE_THICKNESS',['../namespaceopencv__refine.html#a123e899a8848e86e8bcfd1dd0547db2e',1,'opencv_refine']]],
+  ['max_5fnudge_7',['MAX_NUDGE',['../namespaceopencv__refine.html#abd1ca41c9c3042dcf881d13e7556c475',1,'opencv_refine']]],
+  ['max_5fpale_5fshare_8',['MAX_PALE_SHARE',['../namespaceopencv__refine.html#ab926d3f43650d4c2431f5ae78c1bc59f',1,'opencv_refine']]],
+  ['max_5fpixels_9',['MAX_PIXELS',['../namespaceopencv__routes.html#a0cc653e19d0e6d1a4850ad1c0e484042',1,'opencv_routes']]],
+  ['max_5fstart_5foffset_10',['MAX_START_OFFSET',['../namespaceopencv__refine.html#aa91db864e41031d7a7dc1c3f4ad4a91d',1,'opencv_refine']]],
+  ['metrics_11',['METRICS',['../namespacereport__improvements__v2.html#ad5c75f39c47529b56b4a786102ee8301',1,'report_improvements_v2']]],
+  ['min_5fcolumns_12',['MIN_COLUMNS',['../namespaceopencv__refine.html#a16826dd2d83b8672216db31cf2736fc7',1,'opencv_refine']]],
+  ['min_5fcontrast_13',['MIN_CONTRAST',['../namespaceopencv__refine.html#a23ee985234bea10cfd9ea489f9a01290',1,'opencv_refine']]],
+  ['min_5fdip_14',['MIN_DIP',['../namespaceopencv__refine.html#a9ec345e9481c040f8edc6bbd433cc8a9',1,'opencv_refine']]],
+  ['min_5fgap_15',['MIN_GAP',['../namespaceopencv__refine.html#a536e6496703bb34d9c6e541509861470',1,'opencv_refine']]],
+  ['min_5fnudge_16',['MIN_NUDGE',['../namespaceopencv__refine.html#afdf8cea5dfd035168b66a54de65f08f4',1,'opencv_refine']]],
+  ['min_5fprominence_17',['MIN_PROMINENCE',['../namespaceopencv__refine.html#aaa837ca8d1e533c8004f7eabfdf2a5e7',1,'opencv_refine']]],
+  ['min_5frise_5fabove_18',['MIN_RISE_ABOVE',['../namespaceopencv__refine.html#a1ab1737d476b5f977dcea003870765f1',1,'opencv_refine']]],
+  ['min_5fsurface_5fband_19',['MIN_SURFACE_BAND',['../namespaceopencv__refine.html#ae883f77ed177c870fcf246942ac54bc5',1,'opencv_refine']]],
+  ['min_5fvotes_20',['MIN_VOTES',['../namespaceopencv__refine.html#a1b85d538ab94f2380a50708dca8bdcdd',1,'opencv_refine']]],
+  ['mismatches_21',['mismatches',['../namespacediagnose__labels.html#aac0023c05b0408619dbc1a98badb883f',1,'diagnose_labels']]],
+  ['model_22',['model',['../namespacediagnose__masks.html#a96e9404ac98e354f25265f1b450916e5',1,'diagnose_masks.model'],['../namespacediagnose__presence.html#ace75bef9ae3d0a4f9c22facb528fbf45',1,'diagnose_presence.model'],['../namespaceevaluate.html#a6fc36c643b0642c6a85e9eca97791beb',1,'evaluate.model'],['../namespaceevaluate__multitask.html#a968cb2c8745a59f426a26e094de92f6e',1,'evaluate_multitask.model'],['../namespacetest__losses.html#a4db97af4a05d9a594487d4cb78350fbe',1,'test_losses.model'],['../namespacetest__network.html#a5da6bd13eea2e8b24b1bf03ed638ed85',1,'test_network.model'],['../namespacetrain.html#a943b3c8a55b8e52ba14f9b59e14840d2',1,'train.model'],['../namespacetrain__v1.html#a9d6af3914d05e621a15cf11d300f9329',1,'train_v1.model'],['../namespacetrain__v2.html#a905c77ee64d2175539e1f5d99409fffc',1,'train_v2.model'],['../namespacevisualize__predictions.html#ae6b91574836a0dfecf9de3d89b6b094e',1,'visualize_predictions.model']]],
+  ['model_5fdir_23',['MODEL_DIR',['../namespaceevaluate.html#a6a3d5ac7881f2216bf47b0fd87041fdf',1,'evaluate.MODEL_DIR'],['../namespacev2__inference.html#ae8e6001a63723bdfdf47872490fe2dd0',1,'v2_inference.MODEL_DIR']]]
+];

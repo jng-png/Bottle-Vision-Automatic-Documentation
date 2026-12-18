@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['calculate_5fiou_0',['calculate_iou',['../namespaceevaluate.html#a5776b9b2d15096b06033cbf598a5c578',1,'evaluate']]],
+  ['canvas_20contract_1',['Canvas contract',['../md_docs_2guide_2frontend.html#autotoc_md10',1,'']]],
+  ['check_5fannotation_2',['check_annotation',['../namespaceopencv__refine.html#aa3dbca7121ee054f655c00cb59d4319b',1,'opencv_refine']]],
+  ['check_5foutput_3',['check_output',['../namespaceopencv__refine.html#abb7f005d0630122be340c9aab290adfa',1,'opencv_refine']]],
+  ['checkpoint_4',['CHECKPOINT',['../namespacediagnose__decision.html#ae9ac152ff802e1987aada18e7b6f88c2',1,'diagnose_decision.CHECKPOINT'],['../namespacediagnose__decision__v2.html#a0a0567f813dc39d4f1da318a772edcfc',1,'diagnose_decision_v2.CHECKPOINT'],['../namespacediagnose__gating.html#a8ae8f0aabe7743f4291c20a6aef1932d',1,'diagnose_gating.CHECKPOINT'],['../namespacediagnose__presence.html#a12ceb3513edb1ff78eea6c56d5aa875a',1,'diagnose_presence.CHECKPOINT'],['../namespaceevaluate__multitask.html#a37c84a7b00784bbb7ff97096bf4ffbd7',1,'evaluate_multitask.CHECKPOINT'],['../namespacevisualize__predictions.html#ab5d43f6aca617f2587ddda27ed242773',1,'visualize_predictions.CHECKPOINT']]],
+  ['checkpoint_5fdir_5',['CHECKPOINT_DIR',['../namespacetrain.html#ae05bd644ffd5fb32555cd2985af007d6',1,'train.CHECKPOINT_DIR'],['../namespacetrain__v1.html#a5aad9eb017f70051c730e95481ce5b14',1,'train_v1.CHECKPOINT_DIR'],['../namespacetrain__v2.html#a9859f1fd137ce2aa95168bff4f7d0bcd',1,'train_v2.CHECKPOINT_DIR']]],
+  ['checkpoint_5fpath_6',['CHECKPOINT_PATH',['../namespacetrain.html#afccf21e5f3f4490f51fb7617070a77b6',1,'train.CHECKPOINT_PATH'],['../namespacetrain__v1.html#a5d33b8b074da4f62e2a61ac9c431fbef',1,'train_v1.CHECKPOINT_PATH'],['../namespacetrain__v2.html#a5b7b105dbb07c427e12416a303286144',1,'train_v2.CHECKPOINT_PATH'],['../namespacev2__inference.html#a1d8c48fb540890f33c8a452df3ac066a',1,'v2_inference.CHECKPOINT_PATH']]],
+  ['choices_7',['choices',['../namespaceapp.html#ae0068be58787a6ba8a22338e41777619',1,'app']]],
+  ['collect_5fthreshold_5fcounts_8',['collect_threshold_counts',['../namespacediagnose__decision__v2.html#a65466061a2fafa92df9044f58f04dea8',1,'diagnose_decision_v2']]],
+  ['colors_9',['COLORS',['../namespacevisualize__errors.html#a3fd46fa018e3d9cad34eb67f53a3e0b4',1,'visualize_errors.COLORS'],['../namespacevisualize__predictions.html#a4e29cc6b593a216b546d92b3dabdabc8',1,'visualize_predictions.COLORS'],['../namespacevisualize__predictions__v2.html#a268bafb9b0e3a50db3dd0d617df59b8a',1,'visualize_predictions_v2.COLORS']]],
+  ['column_5ftops_10',['column_tops',['../namespaceopencv__refine.html#a2bf903e7874dc70685e8fc42ae2a433f',1,'opencv_refine']]],
+  ['compare_5fmasks_11',['compare_masks',['../namespacevisualize__errors.html#a27a606f90aa3d0c089a7310bab3540d3',1,'visualize_errors']]],
+  ['compare_5fone_12',['compare_one',['../namespacemask__metrics.html#af9fe8862b7c2ae0143e375ae77b1d21b',1,'mask_metrics']]],
+  ['compare_5fshapes_13',['compare_shapes',['../namespacebaseline.html#afcc17fa93b62a03fd0b106a96ac0b8b4',1,'baseline']]],
+  ['comparison_14',['comparison',['../namespacevisualize__predictions.html#a2459779b4ad0cb05c8bbbd9d19ae8ad8',1,'visualize_predictions.comparison'],['../namespacediagnose__spatial__v2.html#ac26c1cbeba06b99e524d4e7cf9a463e1',1,'diagnose_spatial_v2.comparison()'],['../md_docs_2guide_2opencv.html#autotoc_md22',1,'Offline comparison']]],
+  ['component_5frows_15',['component_rows',['../namespacediagnose__spatial__v2.html#a5d97d2b94155a593eeccfc8bc7672377',1,'diagnose_spatial_v2']]],
+  ['components_16',['components',['../namespacediagnose__spatial__v2.html#a70497cc9a7e009200ad1d538aafc9f9e',1,'diagnose_spatial_v2']]],
+  ['configs_17',['CONFIGS',['../namespacereport__improvements__v2.html#a909de47b0971e9709f7186bc5ba0dc8b',1,'report_improvements_v2']]],
+  ['contract_18',['contract',['../md_docs_2guide_2frontend.html#autotoc_md10',1,'Canvas contract'],['../md_docs_2guide_2model.html#autotoc_md17',1,'Prediction contract']]],
+  ['convblock_19',['ConvBlock',['../classnetwork_1_1_conv_block.html',1,'network.ConvBlock'],['../classnetwork__v1_1_1_conv_block.html',1,'network_v1.ConvBlock'],['../classnetwork__v2_1_1_conv_block.html',1,'network_v2.ConvBlock']]],
+  ['corrected_5fmasks_20',['corrected_masks',['../namespacevisualize__predictions.html#a84db62e2e04aa0d5b7fdc0a33e450415',1,'visualize_predictions']]],
+  ['corrected_5fzip_21',['corrected_zip',['../classdataset_1_1_bar_i_q_dataset.html#a52a33d69b99b3889e81f26b7fcaade75',1,'dataset::BarIQDataset']]],
+  ['corrections_22',['corrections',['../classdataset_1_1_bar_i_q_dataset.html#a12bcca7d777ad1f5db631607b5395410',1,'dataset::BarIQDataset']]],
+  ['create_5fmasks_23',['create_masks',['../classdataset_1_1_bar_i_q_dataset.html#a71ad6b06dae2d58cb0780489f010c6bd',1,'dataset::BarIQDataset']]],
+  ['criterion_24',['criterion',['../namespacetest__losses.html#ae2522d6607e522fcd13d7db564615705',1,'test_losses.criterion'],['../namespacetrain.html#a90980b3a9ea66c98e519ef8ec252249f',1,'train.criterion'],['../namespacetrain__v1.html#a14e6f19561b52fb7a67c045d6f32c67b',1,'train_v1.criterion'],['../namespacetrain__v2.html#abc1c88b8c191547fb38e36b74e6e544e',1,'train_v2.criterion']]]
+];

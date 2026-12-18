@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['needs_20from_20your_20side_0',['5. Exactly what the UI team needs from your side',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md24',1,'']]],
+  ['negative_1',['negative',['../namespacediagnose__labels.html#accb46b697a5dc8d04a25adc84a81383d',1,'diagnose_labels']]],
+  ['network_2',['network',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md112',1,'6. &lt;span class=&quot;tt&quot;&gt;network.py&lt;/span&gt; — PyTorch multitask neural network'],['../namespacenetwork.html',1,'network']]],
+  ['network_20architecture_3',['D. &lt;span class=&quot;tt&quot;&gt;model/network_v2.py&lt;/span&gt;: the network architecture',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md14',1,'']]],
+  ['network_20py_20—_20pytorch_20multitask_20neural_20network_4',['6. &lt;span class=&quot;tt&quot;&gt;network.py&lt;/span&gt; — PyTorch multitask neural network',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md112',1,'']]],
+  ['network_2epy_5',['network.py',['../network_8py.html',1,'']]],
+  ['network_5fv1_6',['network_v1',['../namespacenetwork__v1.html',1,'']]],
+  ['network_5fv1_2epy_7',['network_v1.py',['../network__v1_8py.html',1,'']]],
+  ['network_5fv2_8',['network_v2',['../namespacenetwork__v2.html',1,'']]],
+  ['network_5fv2_20py_3a_20the_20network_20architecture_9',['D. &lt;span class=&quot;tt&quot;&gt;model/network_v2.py&lt;/span&gt;: the network architecture',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md14',1,'']]],
+  ['network_5fv2_2epy_10',['network_v2.py',['../network__v2_8py.html',1,'']]],
+  ['neural_20network_11',['6. &lt;span class=&quot;tt&quot;&gt;network.py&lt;/span&gt; — PyTorch multitask neural network',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md112',1,'']]],
+  ['next_20engineering_20milestones_12',['17. Next engineering milestones',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md150',1,'']]],
+  ['next_20engineering_20step_13',['Next engineering step',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2bariq__visual__errors_2docs_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md50',1,'']]],
+  ['next_20implementation_20milestone_14',['The next implementation milestone',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md31',1,'']]],
+  ['next_20steps_15',['Next steps',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html#autotoc_md90',1,'Next steps'],['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_bar_i_q___v2___r_e_a_d_m_e.html#autotoc_md100',1,'Next steps']]],
+  ['notes_16',['Notes',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html',1,'Implementation Notes'],['../index.html#autotoc_md1',1,'Release Notes']]],
+  ['notes_20—_20visual_20annotation_20error_20analysis_17',['Implementation Notes — Visual Annotation Error Analysis',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2bariq__visual__errors_2docs_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html',1,'']]],
+  ['notes_20and_20limitations_18',['Notes and limitations',['../dir_e6e4fe423fc2ffbe9b128ec517dfa20d.html#autotoc_md40',1,'']]],
+  ['nudge_5fagree_19',['NUDGE_AGREE',['../namespaceopencv__refine.html#afdd1197804c7e657647ce4eeaf21c17e',1,'opencv_refine']]],
+  ['nudge_5fbin_20',['NUDGE_BIN',['../namespaceopencv__refine.html#a4aee8fa298926e35c89af02b87601840',1,'opencv_refine']]],
+  ['nudge_5ffront_5fline_21',['NUDGE_FRONT_LINE',['../namespaceopencv__refine.html#aaf454eda13ca0660079c0e5d2895621d',1,'opencv_refine']]],
+  ['nudge_5flevel_22',['NUDGE_LEVEL',['../namespaceopencv__refine.html#a061e00fd1510fdfb5520b8aa638e1273',1,'opencv_refine']]],
+  ['nudge_5fspread_23',['NUDGE_SPREAD',['../namespaceopencv__refine.html#a6e4300956b6f11bae1dbfa8599538b93',1,'opencv_refine']]],
+  ['nudge_5fwindow_24',['NUDGE_WINDOW',['../namespaceopencv__refine.html#a8313d9eb8301764957826d53395f0653',1,'opencv_refine']]]
+];

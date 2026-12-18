@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['objective_0',['7. &lt;span class=&quot;tt&quot;&gt;losses.py&lt;/span&gt; — Learning objective',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md119',1,'']]],
+  ['on_20the_20131_20corrected_20photos_20bottle_20inv242_1',['Results on the 131 corrected photos (bottle inv242)',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html#autotoc_md84',1,'']]],
+  ['one_20function_20your_20side_20must_20deliver_2',['C. &lt;span class=&quot;tt&quot;&gt;model/v2_inference.py&lt;/span&gt;: the one function your side must deliver',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md13',1,'']]],
+  ['one_20label_3',['Comparing one label',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md65',1,'']]],
+  ['only_20baseline_4',['11. &lt;span class=&quot;tt&quot;&gt;evaluate.py&lt;/span&gt; — Earlier segmentation-only baseline',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md139',1,'']]],
+  ['opencv_5',['Contract 3: Flask → OpenCV',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md22',1,'']]],
+  ['opencv_20conversion_6',['G. &lt;span class=&quot;tt&quot;&gt;backend/mask_to_polygon.py&lt;/span&gt;: OpenCV conversion',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md17',1,'']]],
+  ['opencv_20integration_20baseline_7',['BarIQ React + Flask + OpenCV integration baseline',['../dir_e6e4fe423fc2ffbe9b128ec517dfa20d.html#autotoc_md34',1,'']]],
+  ['opencv_20liquid_20line_20refinement_20kan_206_20kan_209_20code_20review_203_8',['BarIQ: OpenCV Liquid-Line Refinement (KAN-6, KAN-9, Code Review 3)',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html',1,'']]],
+  ['operations_9',['Main operations',['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md143',1,'']]],
+  ['order_10',['3. Every moving part, in execution order',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md10',1,'']]],
+  ['origin_20requests_11',['Browser cross-origin requests',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md26',1,'']]],
+  ['output_12',['output',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_metrics_01-_01_r_e_a_d_m_e.html#autotoc_md78',1,'CSV output'],['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md66',1,'Dataset analysis and output']]],
+  ['outputs_13',['Outputs',['../dir_151cd947ef11b6fb0b479681b4bc5bd0.html#autotoc_md55',1,'Outputs'],['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html#autotoc_md87',1,'Outputs']]],
+  ['over_20union_20iou_14',['over Union IoU',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_metrics_01-_01_r_e_a_d_m_e.html#autotoc_md76',1,'Intersection over Union (IoU)'],['../md__bar_i_q__annotation__data_2bariq-annotation_2model_2_r_e_a_d_m_e__model.html#autotoc_md134',1,'Mask Intersection over Union (IoU)']]],
+  ['overlay_20functions_15',['Block 5 — Overlay functions',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2bariq__visual__errors_2docs_2_i_m_p_l_e_m_e_n_t_a_t_i_o_n.html#autotoc_md46',1,'']]],
+  ['overview_16',['Overview',['../dir_151cd947ef11b6fb0b479681b4bc5bd0.html#autotoc_md52',1,'Overview'],['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_metrics_01-_01_r_e_a_d_m_e.html#autotoc_md69',1,'Overview'],['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_open_c_v_01-_01_r_e_a_d_m_e.html#autotoc_md83',1,'Overview']]],
+  ['overview_17',['Implementation overview',['../md__bar_i_q__annotation__data_2bariq-annotation_2baseline_2_metrics_01-_01_r_e_a_d_m_e.html#autotoc_md79',1,'']]],
+  ['own_18',['7. What is complete vs. what you still own',['../md__bar_i_q__annotation__data_2bariq-annotation_2backend_2_bar_i_q___model___backend___integration___r_e_a_d_m_e.html#autotoc_md30',1,'']]]
+];

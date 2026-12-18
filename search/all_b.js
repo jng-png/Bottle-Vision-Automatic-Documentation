@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['label_5fpresent_0',['label_present',['../namespacediagnose__labels.html#addcf9302601ac61b66fdc23e6e265c84',1,'diagnose_labels']]],
+  ['labels_1',['LABELS',['../namespacevisualize__errors.html#a20d2103235b95d06ebab38d0dd856b90',1,'visualize_errors.LABELS'],['../namespacebaseline.html#a801e2e5fd3dbdd7863221e953eb7f7e7',1,'baseline.LABELS'],['../namespacemask__metrics.html#a9d682f5a130ff10fe170b9c389d9f207',1,'mask_metrics.LABELS'],['../namespacedataset.html#a80305bb271954f38320b6f7623dc27a3',1,'dataset.LABELS'],['../namespacediagnose__decision__v2.html#a5997e72699a9280e98adab6abdcd87e4',1,'diagnose_decision_v2.LABELS'],['../namespaceevaluate__conservative__v2.html#a3342864194eb8d7c610b988e9770d87a',1,'evaluate_conservative_v2.LABELS'],['../namespaceevaluate__inference__v2.html#a2adb73a03aafc38fe4d0472a7090f444',1,'evaluate_inference_v2.LABELS'],['../namespacev2__inference.html#a98f98f80db03f5f8a588b55be458e582',1,'v2_inference.LABELS'],['../namespacevisualize__predictions__v2.html#aa1a8c7bfc99d06aa3d0669ab95fe352e',1,'visualize_predictions_v2.LABELS']]],
+  ['layers_2',['layers',['../classnetwork_1_1_conv_block.html#a8cdbf3eb5e42888664a1d1cda89de035',1,'network.ConvBlock.layers'],['../classnetwork__v1_1_1_conv_block.html#a008cc8adc34646cecc90a36bf5763a1b',1,'network_v1.ConvBlock.layers'],['../classnetwork__v2_1_1_conv_block.html#aea314208fff166ea8f6011f4fd84e65c',1,'network_v2.ConvBlock.layers']]],
+  ['learning_5frate_3',['LEARNING_RATE',['../namespacetrain.html#a5a667e877ef7a8b45dd56cf6eadacd37',1,'train.LEARNING_RATE'],['../namespacetrain__v1.html#a7100949a33368a4273153f0cf847285b',1,'train_v1.LEARNING_RATE'],['../namespacetrain__v2.html#aaec716fe5c62cd62ff3da577b4fb966b',1,'train_v2.LEARNING_RATE']]],
+  ['legacy_5fflags_4',['LEGACY_FLAGS',['../namespaceevaluate__conservative__v2.html#a324873031982f7d843ccd3f2873cfb45',1,'evaluate_conservative_v2.LEGACY_FLAGS'],['../namespacevisualize__predictions__v2.html#a7840032249c73c3c978995c4e63dab6b',1,'visualize_predictions_v2.LEGACY_FLAGS']]],
+  ['lifecycle_5',['Local service lifecycle',['../md_docs_2guide_2architecture.html#autotoc_md5',1,'']]],
+  ['line_5ftolerance_6',['LINE_TOLERANCE',['../namespaceopencv__refine.html#ae3e3b65a8f1f58270101f75c192d55fe',1,'opencv_refine']]],
+  ['liquid_5fcolour_5fproblem_7',['liquid_colour_problem',['../namespaceopencv__refine.html#ae1eb4405bd21fac8db48ac9949f237f6',1,'opencv_refine']]],
+  ['liquid_5fcolumns_8',['liquid_columns',['../namespaceopencv__refine.html#a0861300e4b57f2adba6c39d8be593c28',1,'opencv_refine']]],
+  ['load_5fannotations_9',['load_annotations',['../namespacebaseline.html#ad63ce43e4c74bb0d323ee9b3fd90248f',1,'baseline']]],
+  ['load_5fdataset_10',['load_dataset',['../namespaceopencv__refine.html#a945e29431a959ac84c0481056a8aa2c4',1,'opencv_refine']]],
+  ['load_5fjsons_11',['load_jsons',['../namespacemask__metrics.html#a39901d2b71c852aee966e6c42e2f4b4c',1,'mask_metrics']]],
+  ['load_5fmodel_12',['load_model',['../namespacev2__inference.html#ac9841bbf00559f1bbd4af3094867b26a',1,'v2_inference']]],
+  ['loader_13',['loader',['../namespaceevaluate.html#a2bc8822e6b93334d535972745cf3c72a',1,'evaluate']]],
+  ['local_20service_20lifecycle_14',['Local service lifecycle',['../md_docs_2guide_2architecture.html#autotoc_md5',1,'']]],
+  ['logits_15',['logits',['../namespacediagnose__masks.html#ac7fd9303dd43dc8ace2dcf60dbf53f12',1,'diagnose_masks.logits'],['../namespaceevaluate.html#a7e25568ff0248cd4fd9e4862fddbe60a',1,'evaluate.logits']]],
+  ['loss_16',['loss',['../namespacetest__losses.html#a0cd82d2be2a75d8c9b78a8a915dd041f',1,'test_losses.loss'],['../namespacetrain.html#ae3cdede0f60feb553df6925f827e3782',1,'train.loss'],['../namespacetrain__v1.html#ad5d5b7948135e654e6e9bb4cbcb9f35c',1,'train_v1.loss'],['../namespacetrain__v2.html#a898cdcefa2b9513ec9a04f28f53fd824',1,'train_v2.loss']]],
+  ['losses_17',['losses',['../namespacelosses.html',1,'']]],
+  ['losses_2epy_18',['losses.py',['../losses_8py.html',1,'']]],
+  ['losses_5fv1_19',['losses_v1',['../namespacelosses__v1.html',1,'']]],
+  ['losses_5fv1_2epy_20',['losses_v1.py',['../losses__v1_8py.html',1,'']]],
+  ['lower_5ffront_5fline_21',['lower_front_line',['../namespaceopencv__refine.html#aff47b0e8c1e398dd099d45f5014d7507',1,'opencv_refine']]]
+];

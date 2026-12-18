@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['back_0',['BACK',['../namespaceopencv__refine.html#a45b479548d6d105337f710fd9b026a71',1,'opencv_refine']]],
+  ['back_5fmask_5fthreshold_1',['BACK_MASK_THRESHOLD',['../namespacev2__inference.html#ae67e6030a3015c53c855615a7da91645',1,'v2_inference']]],
+  ['back_5fmax_5fartifact_5farea_2',['BACK_MAX_ARTIFACT_AREA',['../namespacev2__inference.html#a317db007fd0ada74e85ea7dcbfc2a977',1,'v2_inference']]],
+  ['back_5fmax_5fartifact_5fheight_3',['BACK_MAX_ARTIFACT_HEIGHT',['../namespacev2__inference.html#ab41a0adac56e4a65d47580ea44d4f31a',1,'v2_inference']]],
+  ['back_5fmax_5fartifact_5fpresence_4',['BACK_MAX_ARTIFACT_PRESENCE',['../namespacev2__inference.html#a121d29e29ec9ceb47a0e5e279f75e596',1,'v2_inference']]],
+  ['back_5fmin_5fcomponent_5farea_5',['BACK_MIN_COMPONENT_AREA',['../namespacev2__inference.html#a918a79a1fb2f1aa91b7a8fe8dd498735',1,'v2_inference']]],
+  ['back_5fvisible_6',['back_visible',['../namespacetest__dataset.html#a37d7d31a9908b70bc605f8f7028cb60c',1,'test_dataset']]],
+  ['band_5fstart_7',['BAND_START',['../namespaceopencv__refine.html#a7aabc3c16a027fdb6bfb4d876bd028a1',1,'opencv_refine']]],
+  ['band_5ftop_5flevel_8',['BAND_TOP_LEVEL',['../namespaceopencv__refine.html#ac29e18ca8ac3908022025ebd09c9faa6',1,'opencv_refine']]],
+  ['base_9',['BASE',['../namespaceapp.html#a45a44d7d037143804a3360ace18e96a7',1,'app']]],
+  ['baseline_10',['BASELINE',['../namespacediagnose__decision.html#a3b97d3eac5adc9ffdd953a2e7f7f3c8a',1,'diagnose_decision.BASELINE'],['../namespacediagnose__decision__v2.html#a45dbd68d4cdc85f2b1432262aa1673cc',1,'diagnose_decision_v2.BASELINE'],['../namespacediagnose__gating.html#a44a936faf07752cdbe84fc035ef7a6da',1,'diagnose_gating.BASELINE'],['../namespacediagnose__presence.html#a74b2b0596c9e2280ac71bc21aea36103',1,'diagnose_presence.BASELINE'],['../namespaceevaluate.html#a26c3654b2bb90f4370abc7baa742c40e',1,'evaluate.BASELINE'],['../namespaceevaluate__multitask.html#ad66196dcdcaddf12a318a1a7af74c8ac',1,'evaluate_multitask.BASELINE'],['../namespacetest__dataset.html#ad4a8f576d5878382ff02b243144137e2',1,'test_dataset.BASELINE'],['../namespacetrain.html#aa4f88815d7c806b0bee42cdc15ee506b',1,'train.BASELINE'],['../namespacetrain__v1.html#a80f3f3b7e7b98f26127f82393dbeee17',1,'train_v1.BASELINE'],['../namespacetrain__v2.html#a08eb9f58a6c338fb18de86355508cd92',1,'train_v2.BASELINE'],['../namespacevisualize__predictions.html#afb6b463915478955773c0291997c9eaf',1,'visualize_predictions.BASELINE']]],
+  ['baseline_5fdir_11',['BASELINE_DIR',['../namespaceopencv__routes.html#a4a73973c6f29df3e6c8524c63798b729',1,'opencv_routes']]],
+  ['batch_5fsize_12',['BATCH_SIZE',['../namespacetrain.html#ae1c8b23760312194b1b52663fe5b7a03',1,'train.BATCH_SIZE'],['../namespacetrain__v1.html#a5575ca90f3b2d009d7d34b539ed815b9',1,'train_v1.BATCH_SIZE'],['../namespacetrain__v2.html#a3892aa61109e3900e0c27caafa343451',1,'train_v2.BATCH_SIZE']]],
+  ['best_5fval_5floss_13',['best_val_loss',['../namespacetrain.html#a221d7aa5b6a5cd255970e1009524a9fe',1,'train.best_val_loss'],['../namespacetrain__v1.html#a221d7aa5b6a5cd255970e1009524a9fe',1,'train_v1.best_val_loss'],['../namespacetrain__v2.html#a221d7aa5b6a5cd255970e1009524a9fe',1,'train_v2.best_val_loss']]],
+  ['body_5fstart_14',['BODY_START',['../namespaceopencv__refine.html#a25af0d2a037c1ae37309e5b5f4a0bf96',1,'opencv_refine']]],
+  ['bottle_15',['BOTTLE',['../namespaceopencv__refine.html#a54cd0dcca868cfc8eb0fe416df04323d',1,'opencv_refine']]],
+  ['bottle_5fmask_5fthreshold_16',['BOTTLE_MASK_THRESHOLD',['../namespacev2__inference.html#aa61ba4fca166b3c2fa99a9baf7ab5a09',1,'v2_inference']]],
+  ['bottle_5fmax_5fartifact_5farea_17',['BOTTLE_MAX_ARTIFACT_AREA',['../namespacev2__inference.html#a15844f8947014b78b8edb18a465f017c',1,'v2_inference']]],
+  ['bottle_5fmax_5foriginal_5foverlap_18',['BOTTLE_MAX_ORIGINAL_OVERLAP',['../namespacev2__inference.html#a54d8b15e6f469f1353de5138e8aebc77',1,'v2_inference']]]
+];

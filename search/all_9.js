@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['identity_0',['Import and identity',['../md_docs_2guide_2storage.html#autotoc_md24',1,'']]],
+  ['image_1',['image',['../md_docs_2guide_2architecture.html#autotoc_md4',1,'Follow one image'],['../namespacevisualize__predictions.html#a61e6fc3dd73b08d4b1ac0e3d6cfa72e2',1,'visualize_predictions.image'],['../namespaceapp.html#aacbe26484951741e91f78ec559dd65b4',1,'app.image()']]],
+  ['image_5fname_2',['image_name',['../namespacediagnose__labels.html#adc12b95973a706ffa48f7bd8a19e4891',1,'diagnose_labels']]],
+  ['image_5fsize_3',['IMAGE_SIZE',['../namespacev2__inference.html#a4d11517f854fd80a7f75d735bad8e154',1,'v2_inference']]],
+  ['image_5fsize_4',['image_size',['../classdataset_1_1_bar_i_q_dataset.html#ae745b2dcb0ce8dd6ef0f31b48d6419b6',1,'dataset::BarIQDataset']]],
+  ['images_5',['IMAGES',['../namespaceapp.html#a3be2a40e53ae2164f628b647e51d77b7',1,'app']]],
+  ['images_6',['images',['../classdataset_1_1_bar_i_q_dataset.html#aabd91c322b8cf6ca9367715679896c9a',1,'dataset::BarIQDataset']]],
+  ['images_5fdir_7',['IMAGES_DIR',['../namespaceapp.html#a4776301ce9722c2022ad5412525b7d44',1,'app']]],
+  ['import_20and_20identity_8',['Import and identity',['../md_docs_2guide_2storage.html#autotoc_md24',1,'']]],
+  ['index_9',['index',['../namespaceapp.html#a149eb92716c1084a935e04a8d95f7347',1,'app']]],
+  ['index_2emd_10',['index.md',['../index_8md.html',1,'']]],
+  ['index_5farchive_11',['index_archive',['../namespacevisualize__errors.html#ac8c9697d116c3bd77255f3d651ffa9b7',1,'visualize_errors']]],
+  ['inference_5fadapter_12',['inference_adapter',['../namespaceinference__adapter.html',1,'']]],
+  ['inference_5fadapter_2epy_13',['inference_adapter.py',['../inference__adapter_8py.html',1,'']]],
+  ['inputs_14',['inputs',['../namespacediagnose__labels.html#a7addfa2415f3a8221e43e761e66edc8b',1,'diagnose_labels.inputs'],['../namespacediagnose__masks.html#a8441dd38c22693724a3d9a87193bd90d',1,'diagnose_masks.inputs'],['../namespacediagnose__presence.html#a2b3daef7ac31f28d402679bb82c3a312',1,'diagnose_presence.inputs'],['../namespacetest__dataset.html#a9d0a3eeeab51190e962c7c0df8dfce26',1,'test_dataset.inputs'],['../namespacetest__losses.html#a6d9221a599ca103b7aee36df8e2ea816',1,'test_losses.inputs'],['../namespacetrain.html#a27f6ccbb701917e5b7af4349819540a9',1,'train.inputs'],['../namespacetrain__v1.html#a57bcb21e190acd605a485e12e62d11e8',1,'train_v1.inputs'],['../namespacetrain__v2.html#a37559c2f937880b7fb0791be0bb335d3',1,'train_v2.inputs'],['../namespacevisualize__predictions.html#a883553e5bf6469186e61c061d16f3329',1,'visualize_predictions.inputs']]],
+  ['int_15',['int',['../namespaceapp.html#a881d487c4c662cab36d9e544067d52ce',1,'app']]],
+  ['interfaces_16',['Other interfaces',['../md_docs_2guide_2architecture.html#autotoc_md6',1,'']]],
+  ['interpret_20the_20result_17',['Interpret the result',['../md_docs_2guide_2opencv.html#autotoc_md21',1,'']]],
+  ['investigate_20a_20regression_18',['Investigate a regression',['../md_docs_2guide_2model.html#autotoc_md18',1,'']]],
+  ['iou_19',['iou',['../namespacediagnose__gating.html#a655ba97de3694963dd7683efeb09f44e',1,'diagnose_gating.iou()'],['../namespaceevaluate__multitask.html#a655ba97de3694963dd7683efeb09f44e',1,'evaluate_multitask.iou()'],['../namespacevisualize__predictions__v2.html#aaf778b5e04e48f1ed7359f034e1b02b9',1,'visualize_predictions_v2.iou()']]],
+  ['ipc_20',['TypeScript and Electron IPC',['../md_docs_2guide_2ipc.html',1,'']]],
+  ['ipc_2emd_21',['ipc.md',['../ipc_8md.html',1,'']]],
+  ['is_20made_22',['How a decision is made',['../md_docs_2guide_2opencv.html#autotoc_md20',1,'']]]
+];
